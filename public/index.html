@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Quoto - Monitor your z.ai API quota and limits from your macOS menu bar. Track usage history, get notifications, and never hit limits unexpectedly.">
+    <meta name="keywords" content="z.ai, api, quota, monitor, usage, macos, menu bar, developer">
+    <title>Quoto</title>
+    <link rel="icon" type="image/png" href="images/menuBarIcon.png">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <script src="https://code.iconify.design/iconify-icon/1.0.7/iconify-icon.min.js"></script>
+</head>
+<body>
+    <nav class="nav">
+        <div class="container nav-container">
+            <div class="logo">
+                <img src="images/menuBarIcon.png" alt="Quoto" class="logo-icon">
+                <span class="logo-text">Quoto</span>
+            </div>
+            <a href="#download" class="btn btn-primary btn-small">Download</a>
+        </div>
+    </nav>
+    
+    <section class="hero">
+        <div class="container hero-content">
+            <div class="hero-left">
+                <h1 class="hero-title">Monitor Your z.ai Quota Effortlessly</h1>
+                <p class="hero-subtitle">The beautiful macOS menu bar app that tracks your API usage, shows history, and keeps you within limits.</p>
+                <div class="hero-cta">
+                    <a href="https://apps.apple.com" target="_blank" class="btn btn-primary btn-large">
+                        <iconify-icon icon="mdi:apple" width="20" height="20"></iconify-icon>
+                        Download on App Store
+                    </a>
+                </div>
+            </div>
+            <div class="hero-right">
+                <img src="images/hero-image.jpg" alt="Quoto App Preview" class="hero-image">
+            </div>
+        </div>
+    </section>
+
+    <section class="features" id="features">
+        <div class="container">
+            <h2 class="section-title">Why Choose Quoto?</h2>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <iconify-icon icon="mdi:chart-bar" width="28" height="28"></iconify-icon>
+                    </div>
+                    <h3>Real-Time Monitoring</h3>
+                    <p>Track all your quota limits at a glance with beautiful color-coded progress bars.</p>
+                </div>
+
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <iconify-icon icon="mdi:chart-line-variant" width="28" height="28"></iconify-icon>
+                    </div>
+                    <h3>Usage History</h3>
+                    <p>View beautiful line charts showing your usage patterns over 7, 14, or 30 days.</p>
+                </div>
+
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <iconify-icon icon="mdi:cog" width="28" height="28"></iconify-icon>
+                    </div>
+                    <h3>Fully Customizable</h3>
+                    <p>Choose which limits to show, set refresh intervals, and configure your preferences.</p>
+                </div>
+
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <iconify-icon icon="mdi:shield-check" width="28" height="28"></iconify-icon>
+                    </div>
+                    <h3>Secure & Private</h3>
+                    <p>Your API key is stored in macOS keychain. No data leaves your device.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="download" id="download">
+        <div class="container download-container">
+            <div class="download-content">
+                <h2 class="section-title">Ready to Get Started?</h2>
+                <p class="download-subtitle">Download Quoto for macOS 13.0 or later</p>
+                <div class="download-buttons">
+                    <a href="https://apps.apple.com" target="_blank" class="btn btn-primary btn-large">
+                        <iconify-icon icon="mdi:apple" width="24" height="24"></iconify-icon>
+                        Download on App Store
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="faq" id="faq">
+        <div class="container">
+            <h2 class="section-title">FAQ</h2>
+            <div class="faq-list">
+                <div class="faq-item">
+                    <button class="faq-question">What API do I need to use Quoto?</button>
+                    <div class="faq-answer">
+                        <p>You need a z.ai API key. You can get one from the z.ai dashboard. The key is securely stored in macOS keychain.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question">Is my data sent to any servers?</button>
+                    <div class="faq-answer">
+                        <p>No! Quoto only connects to z.ai's API to fetch your quota data. Your usage history is stored locally on your Mac. Nothing is sent to third-party servers.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question">Can I use multiple z.ai accounts?</button>
+                    <div class="faq-answer">
+                        <p>Currently, Quoto supports one API key at a time. If you need to switch accounts, you can update your key in Settings.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question">How often does Quoto refresh my data?</button>
+                    <div class="faq-answer">
+                        <p>You can set auto-refresh intervals (every 1, 5, 15, or 60 minutes) in Settings. You can also manually refresh anytime with one click from the menu bar.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container footer-content">
+            <div class="footer-left">
+                <div class="footer-logo">
+                    <img src="images/menuBarIcon.png" alt="Quoto" class="logo-icon">
+                    <span class="logo-text">Quoto</span>
+                </div>
+                <p class="footer-tagline">Monitor your z.ai API quota effortlessly</p>
+            </div>
+            <div class="footer-links">
+                <a href="#features">Features</a>
+                <a href="#faq">FAQ</a>
+                <a href="#download">Download</a>
+                <a href="privacy.html">Privacy</a>
+                <a href="terms.html">Terms</a>
+            </div>
+            <div class="footer-right">
+                <p class="footer-copyright">© 2026 Quoto. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="app.js"></script>
+</body>
+</html>
